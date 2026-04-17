@@ -12,7 +12,6 @@ interface Particle {
 const PARTICLE_COUNT = 60
 const MIN_RADIUS = 1
 const MAX_RADIUS = 3
-const MIN_SPEED = 0.1
 const MAX_SPEED = 0.5
 
 function random(min: number, max: number): number {
