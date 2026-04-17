@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Smooth scrolling for navigation */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Theme CSS Variables */
+:root {
+  /* Light mode gradient colors */
+  --gradient-start: #e0f2fe;
+  --gradient-mid: #ede9fe;
+  --gradient-end: #cffafe;
+
+  /* Text colors */
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+}
+
+.dark {
+  /* Dark mode gradient colors */
+  --gradient-start: #0f172a;
+  --gradient-mid: #1e1b4b;
+  --gradient-end: #0c4a6e;
+
+  /* Text colors */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+}
+
+/* Hero section fallback for browsers without dvh support */
+@supports not (height: 100dvh) {
+  #hero {
+    height: 100vh;
+  }
+}
